@@ -1,0 +1,80 @@
+{
+  "updated": "2026-11-30",
+  "issues": [
+    {
+      "date": "2026-11-30",
+      "items": [
+        {
+          "date": "2026-11-23",
+          "cat": "wind",
+          "ko": "영광 낙월 해상풍력 364.8MW 상업운전 개시, 국내 최대 단일 해상풍력",
+          "en": "Yeonggwang Nakwol 364.8 MW offshore wind starts commercial operation, Korea's largest single offshore wind farm",
+          "sko": "5.7MW 터빈 64기로 11월 18일 전력 판매를 시작했습니다. 국내 다른 운영 중인 해상풍력을 모두 합친 용량(약 352MW)보다 큽니다.",
+          "sen": "64 x 5.7 MW turbines began full power sales on 18 November, exceeding the ~352 MW combined capacity of Korea's other operating offshore wind farms.",
+          "src": "Ocean Energy Resources",
+          "url": "https://ocean-energyresources.com/2026/11/23/b-grimm-power-starts-364-8-mw-offshore-wind-operations-in-south-korea"
+        },
+        {
+          "date": "2026-11-25",
+          "cat": "wind",
+          "ko": "한화오션, 전북 서남권 해상풍력 800MW(부안) 컨소시엄 불참 공시",
+          "en": "Hanwha Ocean withdraws from the 800 MW Jeonbuk Southwest (Buan) offshore wind consortium",
+          "sko": "한수원 주도 컨소시엄에서 빠지기로 최종 결정했다고 11월 25일 공시했습니다. 사유는 밝히지 않았습니다.",
+          "sen": "Hanwha Ocean disclosed on 25 November that it will not take part in the KHNP-led consortium. No reason was given.",
+          "src": "offshoreWIND.biz",
+          "url": "https://www.offshorewind.biz/2026/11/25/hanwha-ocean-withdraws-from-800-mw-south-korean-offshore-wind-project"
+        },
+        {
+          "date": "2026-11-25",
+          "cat": "wind",
+          "ko": "서부발전·뷔나에너지·CIP, 태안 해상풍력 504MW 내년 착공 준비",
+          "en": "KOWEPO, Vena Energy and CIP prepare to start construction of the 504 MW Taean offshore wind farm next year",
+          "sko": "11월 24일 태안발전본부에서 경영진 간담회를 열고 주요 계약과 사업 일정을 논의했습니다.",
+          "sen": "Executives met at the Taean power complex on 24 November to discuss key contracts and the project schedule.",
+          "src": "오마이뉴스",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003288142"
+        },
+        {
+          "date": "2026-11-27",
+          "cat": "wind",
+          "ko": "2027년 재생에너지 계약시장 고시 초안 공개: 해상풍력 연 2회 입찰, 20년 계약 원칙",
+          "en": "Draft rules for the 2027 renewable contract market: up to two offshore wind tenders a year, 20-year contracts",
+          "sko": "RPS를 대체하는 계약시장 초안이 11월 27일 설명회에서 공개됐습니다. 계통 접속 권리는 아직 내부 검토 중입니다.",
+          "sen": "The draft contract market replacing the RPS was presented on 27 November. Grid connection rights remain under internal review.",
+          "src": "Korea Wind Intelligence",
+          "url": "https://www.koreawindintel.com/korea-contract-market-draft-rules-offshore-wind-briefing"
+        },
+        {
+          "date": "2026-11-27",
+          "cat": "wind",
+          "ko": "하반기 해상풍력 고정가격 입찰 12월 10일 마감",
+          "en": "H2 2026 offshore wind fixed-price auction closes on 10 December",
+          "sko": "약 2.2GW 규모의 하반기 입찰이 12월 10일 마감됩니다. 국산 터빈 업체들의 수주 경쟁도 본격화되고 있습니다.",
+          "sen": "The ~2.2 GW second-half auction closes on 10 December, with domestic turbine makers competing for supply.",
+          "src": "메가경제",
+          "url": "https://m.megaeconomy.co.kr/news/amp.html?ncode=1065576766825281"
+        },
+        {
+          "date": "2026-11-20",
+          "cat": "cable",
+          "ko": "LS전선, 한전 화원–안좌 154kV 해저케이블 14km 용량증대 2차 사업 수주",
+          "en": "LS Cable wins KEPCO's second Hwawon–Anjwa 154 kV subsea cable capacity expansion (14 km)",
+          "sko": "LS마린솔루션의 9,000톤급 포설선 GL2030이 투입되며 2028년 12월 준공 목표입니다.",
+          "sen": "LS Marine Solution's 9,000-tonne cable-laying vessel GL2030 will install the cable, with completion targeted for December 2028.",
+          "src": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261120043300003"
+        },
+        {
+          "date": "2026-11-09",
+          "cat": "dredging",
+          "ko": "진해신항 1단계 준설공사, 12월 발주 목표로 행정절차 진행",
+          "en": "Jinhae New Port phase 1 dredging works: procurement targeted for December",
+          "sko": "부산지방해양수산청이 대안입찰 방식 입찰안내서 심의를 거쳐 12월 발주를 추진하고 있습니다. 환경영향평가 본안도 제출됐습니다.",
+          "sen": "Busan Regional Office of Oceans and Fisheries is preparing an alternative-design tender for December; the main EIA report has been submitted.",
+          "src": "부산지방해양수산청",
+          "url": "https://busan.mof.go.kr/boardFileDown.do?file_idx=171082"
+        }
+      ]
+    }
+  ]
+}

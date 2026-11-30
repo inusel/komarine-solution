@@ -162,6 +162,29 @@ header.solid .burger{color:var(--navy)}
 .mk-view li b{color:#fff;display:block}
 .asof{font-size:12.5px;color:#7f93a8;margin-top:18px}
 
+/* NEWS */
+.news{margin-top:44px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:30px}
+.news-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.news-head h3{color:#fff;font-size:24px;line-height:1.3}
+.news-head h3 small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sea-2);font-weight:700;margin-bottom:4px}
+.news-head .upd{font-size:13px;color:#9fb1c3}
+.news-head .upd b{color:var(--sand)}
+.nfilters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.nfilters button{border:1px solid rgba(255,255,255,.18);background:transparent;color:#cfdae6;padding:7px 14px;border-radius:999px;font:600 13px inherit;font-family:inherit;cursor:pointer}
+.nfilters button.on{background:var(--sea);border-color:var(--sea);color:#fff}
+.nissue{margin-top:18px}
+.nissue-date{font:800 13px Inter,sans-serif;letter-spacing:.08em;color:var(--sand);padding:6px 0;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:4px}
+.nitem{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.nitem .d{font:600 13px Inter,sans-serif;color:#8ea3b8;padding-top:3px}
+.nitem .d .cat{display:inline-block;margin-top:6px}
+.nitem a.t{color:#fff;font-weight:700;font-size:15.5px;line-height:1.45}
+.nitem a.t:hover{color:var(--sea-2);text-decoration:underline;text-underline-offset:3px}
+.nitem p{font-size:14px;color:#b9c7d5;margin-top:4px}
+.nitem .s{font-size:12.5px;color:#7f93a8;margin-top:4px}
+.nmore{margin-top:20px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;padding:11px 18px;border-radius:10px;font:700 14px inherit;font-family:inherit;cursor:pointer}
+.nmore:hover{background:rgba(255,255,255,.08)}
+.nempty{color:#9fb1c3;font-size:14px;padding:14px 0}
+
 /* CAREER */
 .career-top{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:44px 0 54px}
 .cbox{border-left:3px solid var(--sea);padding:6px 0 6px 18px}
@@ -262,6 +285,8 @@ footer b{color:#cfdae6}
   .ptable td.yr,.ptable td.ct{width:auto;display:inline-block}
 }
 @media (max-width:560px){
+  .nitem{grid-template-columns:1fr;gap:4px}
+  .news{padding:22px 18px}
   .role-grid,.mk-view ol,.fg{grid-template-columns:1fr}
   .kpis{grid-template-columns:1fr 1fr}
   .biz-body .scope{columns:1}
@@ -588,6 +613,16 @@ footer b{color:#cfdae6}
         <li><b>Global capability + local supply chain</b>As local-content scoring tightens, overseas vessels and methods must be combined with Korean suppliers.</li>
       </ol>
     </div>
+    <div class="news reveal" id="news">
+      <div class="news-head">
+        <h3><small>Weekly Offshore News</small><span class="ko">주간 한국 해양건설 뉴스</span><span class="en">Korea offshore news, weekly</span></h3>
+        <div class="upd"><span class="ko">매주 월요일 업데이트 · 최근</span><span class="en">Updated every Monday · latest</span> <b id="newsUpd">—</b></div>
+      </div>
+      <div class="nfilters" id="nfilters"></div>
+      <div id="newsList"><div class="nempty"><span class="ko">뉴스를 불러오는 중입니다…</span><span class="en">Loading news…</span></div></div>
+      <button type="button" class="nmore" id="newsMore" hidden></button>
+    </div>
+
     <p class="asof ko">* 수치는 2026년 11월 20일 기준 공개 자료이며, 정부 계획 변경에 따라 달라질 수 있습니다.</p>
     <p class="asof en">* Figures from public sources as of 20 November 2026 and subject to change with government plans.</p>
   </div>
@@ -825,6 +860,39 @@ function counts(){
   $('#statCountries').firstChild.nodeValue = nC;
   $$('.cnt').forEach(e => e.textContent = P.filter(p => p.c===e.dataset.cat).length);
 }
+/* ---------- Weekly news (news.json) ---------- */
+let NEWS = null, nFilter = 'all', nShown = 2;
+function renderNews(){
+  const list = $('#newsList'), more = $('#newsMore');
+  if(!NEWS){ return; }
+  const issues = NEWS.issues || [];
+  $('#newsUpd').textContent = NEWS.updated || (issues[0] && issues[0].date) || '—';
+  const keys = ['all','wind','cable','pipeline','dredging'];
+  $('#nfilters').innerHTML = keys.map(k => `<button type="button" data-n="${k}" class="${nFilter===k?'on':''}">${esc(k==='all' ? (lang==='ko'?'전체':'All') : CATS[k][lang])}</button>`).join('');
+  $$('#nfilters button').forEach(b => b.onclick = () => { nFilter = b.dataset.n; renderNews(); });
+  const filtered = issues.map(is => ({date:is.date, items:(is.items||[]).filter(it => nFilter==='all' || it.cat===nFilter)})).filter(is => is.items.length);
+  if(!filtered.length){ list.innerHTML = `<div class="nempty">${lang==='ko'?'해당 분야 뉴스가 아직 없습니다.':'No news in this category yet.'}</div>`; more.hidden = true; return; }
+  list.innerHTML = filtered.slice(0, nShown).map(is => `
+    <div class="nissue">
+      <div class="nissue-date">${lang==='ko' ? esc(is.date)+' 업데이트' : 'Week of '+esc(is.date)}</div>
+      ${is.items.map(it => `
+        <div class="nitem">
+          <div class="d">${esc(it.date||'')}<br><span class="cat ${esc(it.cat)}">${esc((CATS[it.cat]||{})[lang]||'')}</span></div>
+          <div>
+            <a class="t" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(lang==='ko' ? (it.ko||it.en) : (it.en||it.ko))}</a>
+            <p>${esc(lang==='ko' ? (it.sko||'') : (it.sen||''))}</p>
+            <div class="s">${lang==='ko'?'출처':'Source'}: ${esc(it.src||'')}</div>
+          </div>
+        </div>`).join('')}
+    </div>`).join('');
+  if(filtered.length > nShown){ more.hidden = false; more.textContent = lang==='ko' ? `지난 뉴스 더 보기 (${filtered.length - nShown}주)` : `Show earlier weeks (${filtered.length - nShown})`; }
+  else more.hidden = true;
+}
+$('#newsMore').addEventListener('click', () => { nShown += 4; renderNews(); });
+fetch('news.json?v=' + Date.now()).then(r => r.json()).then(j => { NEWS = j; renderNews(); }).catch(() => {
+  $('#newsList').innerHTML = '<div class="nempty"><span class="ko">뉴스를 불러오지 못했습니다.</span><span class="en">Could not load news.</span></div>';
+});
+
 function setLang(l){
   lang = l;
   document.documentElement.className = l;
@@ -832,7 +900,7 @@ function setLang(l){
   document.title = l==='ko' ? '(주)코마린 솔루션 | 해양건설 엔지니어링·컨설팅' : 'KOMARINE SOLUTION | Marine Construction Engineering & Consulting';
   $$('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang===l));
   try{ localStorage.setItem('komarine-lang', l); }catch(e){}
-  renderFilters(); renderTable();
+  renderFilters(); renderTable(); renderNews();
 }
 
 /* Business "refs" links jump to filtered table */
