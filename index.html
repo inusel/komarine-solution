@@ -185,6 +185,36 @@ header.solid .burger{color:var(--navy)}
 .nmore:hover{background:rgba(255,255,255,.08)}
 .nempty{color:#9fb1c3;font-size:14px;padding:14px 0}
 
+/* NEWSLETTER */
+.nl{margin-top:26px;position:relative;border-radius:var(--radius);padding:34px;background:linear-gradient(135deg,rgba(14,143,163,.18),rgba(6,24,43,.55) 52%,rgba(226,168,60,.14));border:1px solid rgba(19,181,201,.38);overflow:hidden}
+.nl::after{content:"⚓";position:absolute;right:-14px;bottom:-46px;font-size:170px;line-height:1;color:rgba(255,255,255,.045);pointer-events:none}
+.nl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;position:relative;z-index:1}
+.nl-kicker{display:inline-block;font:700 11.5px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--sea-2);margin-bottom:10px}
+.nl h3{color:#fff;font-size:26px;line-height:1.3;font-weight:800;letter-spacing:-.01em}
+.nl h3 em{font-style:normal;color:var(--sand)}
+.nl-lead{font-size:14.5px;color:#b9c7d5;margin-top:10px;max-width:660px}
+.nl-vol{flex:none;text-align:right;border-left:1px solid rgba(255,255,255,.14);padding-left:22px}
+.nl-vol .v{font:800 13px Inter,sans-serif;letter-spacing:.12em;color:var(--sand)}
+.nl-vol .d{font-size:12.5px;color:#9fb1c3;margin-top:4px;line-height:1.5}
+.nl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px;position:relative;z-index:1}
+.nl-card{background:rgba(4,17,32,.5);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:18px 18px 14px}
+.nl-card .pt{font:700 10.5px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sea-2)}
+.nl-card h4{color:#fff;font-size:15px;line-height:1.45;margin:8px 0 10px}
+.nl-card ul{list-style:none}
+.nl-card li{font-size:13.2px;line-height:1.5;color:#c8d5e2;padding:7px 0 7px 14px;position:relative;border-top:1px solid rgba(255,255,255,.07)}
+.nl-card li:first-child{border-top:0;padding-top:1px}
+.nl-card li::before{content:"";position:absolute;left:0;top:14px;width:6px;height:2px;background:var(--sea-2)}
+.nl-card li:first-child::before{top:8px}
+.nl-card li b{color:#eef4fa;font-weight:700}
+.nl-card li .s{color:#8ea3b8}
+.nl-card p{font-size:13.2px;color:#b9c7d5;line-height:1.6}
+.nl-card p.q{color:#e8eef5;font-size:13.5px;line-height:1.65;border-left:2px solid var(--sand);padding-left:12px}
+.nl-cta{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;position:relative;z-index:1}
+.nl-cta p{font-size:13.5px;color:#9fb1c3;max-width:620px}
+.nl-cta p b{color:#fff}
+.nl-cta .btns{gap:10px}
+.nl-cta .btn{padding:11px 18px;font-size:14px}
+
 /* CAREER */
 .career-top{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:44px 0 54px}
 .cbox{border-left:3px solid var(--sea);padding:6px 0 6px 18px}
@@ -276,6 +306,9 @@ footer b{color:#cfdae6}
   .biz,.mk-grid,.contact,.ceo,.mk-intro{grid-template-columns:1fr}
   .ceo-card{position:static}
   .mk-view{grid-template-columns:1fr}
+  .nl{padding:26px 22px}
+  .nl-grid{grid-template-columns:1fr}
+  .nl-vol{text-align:left;border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.14);padding-top:10px;width:100%}
   .career-top{grid-template-columns:repeat(2,1fr)}
   .ptable thead{display:none}
   .ptable,.ptable tbody,.ptable tr,.ptable td{display:block;width:100%}
@@ -287,6 +320,8 @@ footer b{color:#cfdae6}
 @media (max-width:560px){
   .nitem{grid-template-columns:1fr;gap:4px}
   .news{padding:22px 18px}
+  .nl{padding:22px 18px}
+  .nl h3{font-size:22px}
   .role-grid,.mk-view ol,.fg{grid-template-columns:1fr}
   .kpis{grid-template-columns:1fr 1fr}
   .biz-body .scope{columns:1}
@@ -311,6 +346,7 @@ footer b{color:#cfdae6}
       <a href="#business"><span class="ko">사업 분야</span><span class="en">Business</span></a>
       <a href="#projects"><span class="ko">수행실적</span><span class="en">Projects</span></a>
       <a href="#market"><span class="ko">한국 시장</span><span class="en">Korea Market</span></a>
+      <a href="#newsletter"><span class="ko">뉴스레터</span><span class="en">Newsletter</span></a>
       <a href="#career"><span class="ko">경력</span><span class="en">Career</span></a>
       <a href="#ceo"><span class="ko">대표이사</span><span class="en">CEO</span></a>
       <a href="#contact"><span class="ko">문의하기</span><span class="en">Contact</span></a>
@@ -621,6 +657,81 @@ footer b{color:#cfdae6}
       <div class="nfilters" id="nfilters"></div>
       <div id="newsList"><div class="nempty"><span class="ko">뉴스를 불러오는 중입니다…</span><span class="en">Loading news…</span></div></div>
       <button type="button" class="nmore" id="newsMore" hidden></button>
+    </div>
+
+    <!-- KOMARINE NEWSLETTER (preview) -->
+    <div class="nl reveal" id="newsletter">
+      <div class="nl-top">
+        <div>
+          <span class="nl-kicker">KOMARINE NEWSLETTER · PREMIER ISSUE</span>
+          <h3 class="ko">코마린 뉴스레터 <em>창간호</em> 맛보기</h3>
+          <h3 class="en">KOMARINE Newsletter <em>Issue 01</em> · free preview</h3>
+          <p class="nl-lead ko">국내 해양·해상풍력 소식과 reNEWS·OffshoreWIND.biz·Asia Wind Energy 세 매체 큐레이션, 박상경 대표의 현장 한 줄 시선을 한 편에 담았습니다. 2026년 12월 10일 창간호에서 몇 가지를 먼저 보여드립니다.</p>
+          <p class="nl-lead en">Korean offshore and offshore wind news, a curated read of reNEWS, OffshoreWIND.biz and Asia Wind Energy, and a one-line view from the field by CEO Sang-Kyung Park — in one issue. Here is a preview of the premier issue of 10 December 2026.</p>
+        </div>
+        <div class="nl-vol">
+          <div class="v">VOL. 01</div>
+          <div class="d ko">2026. 12. 10. 창간호 · 격주 발행</div>
+          <div class="d en">Premier issue, 10 Dec 2026 · fortnightly</div>
+        </div>
+      </div>
+
+      <div class="nl-grid">
+        <article class="nl-card">
+          <div class="pt">Part 1 · <span class="ko">국내 소식</span><span class="en">Korea</span></div>
+          <ul class="ko">
+            <li><b>군산항 75번 선석</b>, 해상풍력 지원항만 민자 개발 시동 <span class="s">12.8</span></li>
+            <li>국회 토론회 “정부 해저 조사 의무화·전용항만 확충 시급” <span class="s">12.7</span></li>
+            <li>LS전선–독일 TenneT <b>BalWin5</b> 본계약, 2027년 2분기로 조정 <span class="s">12.1</span></li>
+            <li>진해신항 1단계 <b>2,013억 원</b> 규모 준설공사 연말 발주 예고</li>
+          </ul>
+          <ul class="en">
+            <li><b>Gunsan Port berth 75</b>: private development of an offshore wind support port begins <span class="s">8 Dec</span></li>
+            <li>Assembly debate: mandatory state seabed surveys and more dedicated ports <span class="s">7 Dec</span></li>
+            <li>LS Cable–TenneT <b>BalWin5</b> main contract moved to Q2 2027 <span class="s">1 Dec</span></li>
+            <li>Jinhae New Port phase 1 dredging, <b>KRW 201.3 bn</b>, due for tender late this year</li>
+          </ul>
+        </article>
+
+        <article class="nl-card">
+          <div class="pt">Part 2 · <span class="ko">해외 3대 매체</span><span class="en">Global curation</span></div>
+          <ul class="ko">
+            <li><b>reNEWS</b> 세계 최대 케이블 포설선 <b>Fleeming Jenkin</b> 취역, 케이블 실으러 한국행</li>
+            <li><b>OffshoreWIND.biz</b> East Anglia Two TP 64기 1차 강재 완료 · Baltica 2 모노파일 75%</li>
+            <li><b>Asia Wind Energy</b> GS엔텍 모노파일 연 15만 톤 증설 … 에퀴노르 철수·9~10년 인허가</li>
+          </ul>
+          <ul class="en">
+            <li><b>reNEWS</b> World's largest cable-layer <b>Fleeming Jenkin</b> in service, bound for Korea for cable</li>
+            <li><b>OffshoreWIND.biz</b> East Anglia Two: primary steel for 64 TPs done · Baltica 2 monopiles 75%</li>
+            <li><b>Asia Wind Energy</b> GS Entec lifts monopile output to 150,000 t … Equinor exit, 9–10 year permits</li>
+          </ul>
+        </article>
+
+        <article class="nl-card">
+          <div class="pt">Part 3 · <span class="ko">현장 한 줄 시선</span><span class="en">View from the field</span></div>
+          <p class="q ko">한국 케이블을 싣고 가는 세계 최대 포설선, 정작 우리 앞바다엔 언제 설 수 있을까.</p>
+          <p class="q en">The world's largest cable-layer is coming for Korean cable — when will it work in Korean waters?</p>
+          <ul class="ko">
+            <li>선박 카보타지(내항운송 제한)와 불개항장 기항 허가</li>
+            <li>내수 해양조사 규제, 지원항만 선석 부족</li>
+            <li>입지·인허가·항만·통관 일정을 한 묶음으로 검토</li>
+          </ul>
+          <ul class="en">
+            <li>Vessel cabotage and port-call permits for non-open ports</li>
+            <li>Domestic survey rules and scarce support-berth capacity</li>
+            <li>Site, permits, port and customs reviewed as one package</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="nl-cta">
+        <p class="ko">창간호 전문과 다음 호는 이메일로 보내드립니다. <b>성함·소속·받으실 이메일</b>을 적어 신청해 주세요. <b>steven.park@komarine.co.kr</b></p>
+        <p class="en">The full premier issue and future editions are sent by email. Write to <b>steven.park@komarine.co.kr</b> with your <b>name, organisation and email</b>.</p>
+        <div class="btns">
+          <a class="btn primary" href="mailto:steven.park@komarine.co.kr?subject=%5B%EC%BD%94%EB%A7%88%EB%A6%B0%20%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0%5D%20%EA%B5%AC%EB%8F%85%20%EC%8B%A0%EC%B2%AD&body=%EC%84%B1%ED%95%A8%3A%0A%EC%86%8C%EC%86%8D%3A%0A%EB%B0%9B%EC%9C%BC%EC%8B%A4%20%EC%9D%B4%EB%A9%94%EC%9D%BC%3A%0A%0A%EC%BD%94%EB%A7%88%EB%A6%B0%20%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0%20%EA%B5%AC%EB%8F%85%EC%9D%84%20%EC%8B%A0%EC%B2%AD%ED%95%A9%EB%8B%88%EB%8B%A4."><span class="ko">구독 신청</span><span class="en">Subscribe</span> →</a>
+          <a class="btn ghost" href="mailto:steven.park@komarine.co.kr?subject=%5B%EC%BD%94%EB%A7%88%EB%A6%B0%20%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0%5D%20%EB%AC%B8%EC%9D%98"><span class="ko">뉴스레터 문의</span><span class="en">Enquire</span></a>
+        </div>
+      </div>
     </div>
 
     <p class="asof ko">* 수치는 2026년 11월 20일 기준 공개 자료이며, 정부 계획 변경에 따라 달라질 수 있습니다.</p>
