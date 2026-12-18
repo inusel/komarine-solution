@@ -1,6 +1,166 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-18",
   "issues": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "date": "2026-12-16",
+          "cat": "wind",
+          "ko": "동서발전·전북도·한수원, 부안 서남권 해상풍력 확산단지1(800MW) 실시협약",
+          "en": "KOWEPO, Jeonbuk Province and KHNP sign the 800 MW Buan offshore wind cluster agreement",
+          "sko": "부안 위도 해역 800MW(10MW급 80기, 총사업비 7조 2,910억 원) 사업으로, 동서발전이 지분 30%로 공동 최대 주주에 참여합니다. 배후항만·유지보수 인프라 2,975억 원과 나셀·모노파일 공장 2,260억 원 투자, 도내 시공 58%·기자재 80% 조건이 함께 담겼습니다.",
+          "sen": "The 800 MW project off Buan (80 x 10 MW, KRW 7.29 trillion) makes KOWEPO a 30% co-lead shareholder, with KRW 297.5 bn for a support port and O&M base, KRW 226 bn for nacelle and monopile plants, and local-content conditions of 58% construction and 80% equipment.",
+          "src": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216135600057"
+        },
+        {
+          "date": "2026-12-16",
+          "cat": "wind",
+          "ko": "Ørsted, 호주 Gippsland 1(2.8GW) 인허가 서류 갱신…사업비 최대 130억 호주달러",
+          "en": "Ørsted updates consent documents for Australia's 2.8 GW Gippsland 1, capex up to A$13 bn",
+          "sko": "최대 26MW급 터빈 적용을 검토하는 가운데 추정 자본지출이 100억~130억 호주달러로 제시됐습니다. 상한 기준 약 82억 달러 규모입니다.",
+          "sen": "The filing envisages turbines rated at up to 26 MW and puts estimated capital expenditure at A$10-13 bn, about US$8.2 bn at the top end.",
+          "src": "Recharge",
+          "url": "https://www.rechargenews.com/offshore-wind/orsted-reveals-key-details-of-huge-offshore-wind-project-in-new-documents/2-1-2089731"
+        },
+        {
+          "date": "2026-12-16",
+          "cat": "cable",
+          "ko": "LS마린솔루션, 13,000톤급 국적 해저케이블 포설선 건조 추진…2028년 상반기 도입",
+          "en": "LS Marine Solution building a 13,000-tonne Korean-flagged cable-layer for 2028 delivery",
+          "sko": "국내 해상풍력과 서해안 HVDC 확대에 대응해 13,000톤급 포설선을 건조 중이며 2028년 상반기 도입을 예정하고 있습니다. 57,000km 시공 경험을 바탕으로 AI 해저 데이터망과 통신 노선 사업도 넓히고 있습니다.",
+          "sen": "The company is building a 13,000-tonne cable-laying vessel for delivery in the first half of 2028 to serve Korean offshore wind and West Sea HVDC, while expanding into AI subsea data networks and telecom routes.",
+          "src": "머니터링",
+          "url": "https://www.moneytoring.ai/mv/2674383"
+        },
+        {
+          "date": "2026-12-16",
+          "cat": "cable",
+          "ko": "Prysmian, 19,000톤급 해저케이블 포설선 'Alessandro Volta' 인도",
+          "en": "Prysmian takes delivery of the 19,000-tonne cable-layer Alessandro Volta",
+          "sko": "VARD가 건조한 192.8m 선박으로 11월 30일 인도됐습니다. 캐러셀 3기 합계 19,000톤 적재, 수심 1,500m 이상 포설, DP3 위치유지, 3MW 배터리 하이브리드 시스템을 갖췄습니다.",
+          "sen": "Delivered by VARD on 30 November, the 192.8 m vessel carries 19,000 tonnes across three carousels, lays cable in water deeper than 1,500 m, holds DP3 station and runs a 3 MW battery hybrid system.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/offshore-wind/prysmian-takes-delivery-of-cable-laying-vessel/"
+        },
+        {
+          "date": "2026-12-16",
+          "cat": "cable",
+          "ko": "영국 Dogger Bank A, HVDC 해상 송전자산 8억 9,650만 파운드에 매각 완료",
+          "en": "Dogger Bank A completes the GBP 896.5 m sale of its HVDC offshore transmission assets",
+          "sko": "Equitix와 규슈전력 컨소시엄이 해저 송전설비와 해상·육상 변환소를 포함한 자산을 인수해 25년간 소유·운영합니다.",
+          "sen": "A consortium of Equitix and Kyuden Group bought the offshore transmission assets, including subsea transmission infrastructure and the offshore and onshore converter stations, and will own and operate them for 25 years.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/offshore-wind/dogger-bank-a-completes-896-5m-divestment/"
+        },
+        {
+          "date": "2026-12-16",
+          "cat": "cable",
+          "ko": "서해안 HVDC·345kV 송전선로 갈등 속 '도로 활용 지중 HVDC' 대안 부상",
+          "en": "Road-corridor underground HVDC raised as an alternative amid West Sea HVDC and 345 kV line disputes",
+          "sko": "11차 장기 송변전설비계획(72조 8,000억 원)의 충남 관통 노선 반발이 이어지는 가운데, 부여군 토론회에서 가천대 홍준희 교수가 기존 도로망을 활용한 지중 HVDC 송전망 구축을 대안으로 제시했습니다. 신해남~당진 HVDC(500kV·290km)는 2036년 12월 준공 예정입니다.",
+          "sen": "At a Buyeo forum on the KRW 72.8 trillion 11th long-term transmission plan, Professor Hong Jun-hee of Gachon University proposed using existing road corridors to build an underground HVDC grid; the 500 kV, 290 km Sinhaenam-Dangjin HVDC link is due in December 2036.",
+          "src": "NEWS 참여포털",
+          "url": "https://withnews.co.kr/%eb%b6%80%ec%97%ac%ea%b5%b0-%ec%86%a1%ec%a0%84%ec%84%a0%eb%a1%9c-%ea%b0%88%eb%93%b1-%ed%95%b4%eb%b2%95-%eb%aa%a8%ec%83%89-%ec%a7%80%ec%97%ad-%ed%9d%ac%ec%83%9d-%ea%b0%95%ec%9a%94-%eb%a7%90/"
+        },
+        {
+          "date": "2026-12-16",
+          "cat": "dredging",
+          "ko": "벨기에 인공 에너지섬 'Princess Elisabeth Island', 모래 220만㎥ 충진·진동다짐 완료",
+          "en": "Belgium's Princess Elisabeth Island completes 2.2 million cubic metres of sand fill and vibrocompaction",
+          "sko": "DEME와 Jan De Nul 컨소시엄이 6주 만에 섬 내부 모래 충진과 진동다짐을 마쳤습니다. 섬과 해안을 잇는 해저케이블은 2027~2028년에 설치하고 전기설비 공사는 2029년 시작됩니다.",
+          "sen": "The DEME and Jan De Nul (TM Edison) team finished the fill and vibrocompaction in under six weeks; island-to-shore cable installation follows in 2027-2028 and electrical works start in 2029.",
+          "src": "OffshoreWIND.biz",
+          "url": "https://www.offshorewind.biz/2026/12/16/princess-elisabeth-island-on-track-for-offshore-cable-works-in-2027"
+        },
+        {
+          "date": "2026-12-17",
+          "cat": "dredging",
+          "ko": "필리핀 항만청, 바탕가스 상타클라라항 해상풍력 전용항만 110억 페소 PPP 추진",
+          "en": "Philippine Ports Authority prepares a P11 billion PPP for an offshore wind port at Sta. Clara, Batangas",
+          "sko": "PPA 제이 산티아고 청장은 상타클라라항 개조를 민관합작 방식으로 추진한다고 밝혔습니다.",
+          "sen": "PPA General Manager Jay Santiago said the agency is preparing a public-private partnership to retrofit the Port of Sta. Clara in Batangas into a dedicated offshore wind port.",
+          "src": "Philstar",
+          "url": "https://www.philstar.com/business/2026/12/17/2577282/ppa-prepares-p11-billion-ppp-batangas-offshore-wind"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "date": "2026-12-10",
+          "cat": "wind",
+          "ko": "하반기 해상풍력 경쟁입찰 마감…11개 사업 4,616.6MW 몰려 2.1대1 역대 최고 경쟁률 전망",
+          "en": "Korea's H2 offshore wind auction draws 11 projects and 4,616.6 MW, heading for a record 2.1:1 ratio",
+          "sko": "공고 물량 2,200MW에 4,616.6MW가 접수됐고 고정식 6개·부유식 4개·공공주도형 1개가 참여했습니다. 2027년 계약시장 전환을 앞두고 지표 점수가 낮으면 공고용량과 무관하게 선정하지 않을 수 있습니다.",
+          "sen": "Bids totalling 4,616.6 MW against roughly 2,200 MW offered point to a record 2.1:1 ratio, with six fixed-bottom, four floating and one public-led project; the rules allow passing over a project on weak scores regardless of the volume offered.",
+          "src": "일렉트릭파워",
+          "url": "https://www.epj.co.kr/news/articleView.html?idxno=40002"
+        },
+        {
+          "date": "2026-12-11",
+          "cat": "wind",
+          "ko": "뉴욕 Sunrise Wind(924MW), HVDC 송전망 시운전 중 첫 전력 공급",
+          "en": "New York's 924 MW Sunrise Wind delivers first power during HVDC transmission commissioning",
+          "sko": "84기 중 38기를 설치한 가운데 롱아일랜드 계통에 처음 전력을 보냈습니다. 전체 상업운전은 2027년 하반기를 목표로 합니다.",
+          "sen": "With 38 of 84 turbines installed, the project sent its first electricity to Long Island; full commercial operation is targeted for the second half of 2027.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/offshore-wind/sunrise-wind-delivers-first-power/"
+        },
+        {
+          "date": "2026-12-10",
+          "cat": "wind",
+          "ko": "Seatrium ORS, TenneT 2GW 해상 송전망용 잭업선 2척 장기 용선",
+          "en": "Seatrium ORS charters two jack-ups for TenneT's 2 GW offshore grid",
+          "sko": "네덜란드 2GW 해상 송전망의 해상 변환플랫폼 3기를 대상으로 Hook-up과 시운전을 수행합니다.",
+          "sen": "The two jack-up vessels will support hook-up and commissioning of three Dutch 2 GW offshore converter platforms under TenneT's programme.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/offshore-wind/seatrium-ors-charters-duo-for-tennet-campaign/"
+        },
+        {
+          "date": "2026-12-10",
+          "cat": "cable",
+          "ko": "대만 Formosa 4(495MW), 양륙부 해저케이블 HDD 완료…공정률 30%",
+          "en": "Taiwan's 495 MW Formosa 4 completes export cable landfall drilling, construction at 30%",
+          "sko": "5개월 동안 케이블 덕트 2개를 합계 2km 이상 설치했고 최심부는 지표 아래 약 28m입니다.",
+          "sen": "The five-month campaign installed two cable ducts totalling more than 2 km, with the deepest section about 28 m below the surface.",
+          "src": "OffshoreWIND.biz",
+          "url": "https://www.offshorewind.biz/2026/12/10/overall-construction-progress-on-formosa-4-reaches-30-pct-cable-landfall-drilling-completed"
+        },
+        {
+          "date": "2026-12-11",
+          "cat": "cable",
+          "ko": "북해 9개국, 해상풍력 국경 간 비용 분담 원칙 합의",
+          "en": "North Sea countries agree voluntary principles for sharing cross-border offshore wind costs",
+          "sko": "12월 10일 NSEC 장관회의에서 덴마크·독일·네덜란드·벨기에·프랑스·룩셈부르크·아일랜드·노르웨이와 유럽연합이 비용 분담 원칙과 인프라 계획 조율에 합의했습니다.",
+          "sen": "At the 10 December NSEC ministerial, Denmark, Germany, the Netherlands, Belgium, France, Luxembourg, Ireland, Norway and the European Commission agreed voluntary cost-sharing principles and closer coordination of infrastructure planning.",
+          "src": "OffshoreWIND.biz",
+          "url": "https://www.offshorewind.biz/2026/12/11/north-sea-countries-shake-hands-on-offshore-wind-cost-sharing"
+        },
+        {
+          "date": "2026-12-10",
+          "cat": "cable",
+          "ko": "독일 BNetzA, 북해 해상풍력 연계 송전망 8개 사업 추가 승인",
+          "en": "Germany's BNetzA approves eight more North Sea offshore grid connections",
+          "sko": "2038년까지 최대 53.8GW 해상풍력의 육상 계통 연계를 목표로 합니다.",
+          "sen": "The projects are to be completed by 2038, enabling up to 53.8 GW of offshore wind to be connected to the onshore grid.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/offshore-wind/germany-approves-eight-offshore-grid-projects-in-the-north-sea/"
+        },
+        {
+          "date": "2026-12-09",
+          "cat": "dredging",
+          "ko": "정부 '탄소중립 항만 구축 전략'…해상풍력 지원부두 4→17선석, 설계파 재현기간 100년으로",
+          "en": "Korea's carbon-neutral port strategy lifts offshore wind support berths from 4 to 17 and design waves to a 100-year return period",
+          "sko": "2035년까지 청정에너지 터미널 11선석과 해상풍력 지원부두 17선석을 확보하고, 내년부터 항만 설계기준의 설계파 재현기간을 50년에서 100년으로 올립니다.",
+          "sen": "By 2035 the plan adds 11 clean-energy terminal berths and 17 offshore wind support berths, and from next year raises the design-wave return period for port structures from 50 to 100 years.",
+          "src": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977584"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "items": [
