@@ -1,6 +1,131 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "issues": [
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "date": "2026-12-18",
+          "cat": "dredging",
+          "ko": "광양항 광역 준설토투기장 조성공사(6차), 현대건설과 965.39억 원 계약",
+          "en": "Hyundai E&C signs KRW 96.5 bn 6th tranche for Gwangyang Port dredged-soil disposal site",
+          "sko": "현대건설이 12월 18일 조달청(수요기관 해양수산부)과 6차분 965.39억 원(금차 394일) 계약을 체결했습니다. 총사업비 5,418억 원, 외곽호안 7.5km, 면적 420만㎡, 수토용량 3,354만㎥ 규모로 2027년 10월 준공, 2028~2033년 매립을 목표로 합니다.",
+          "sen": "Hyundai E&C will deliver the 6th tranche (KRW 96.5 bn, 394 days) of the KRW 541.8 bn project: 7.5 km of outer breakwater, 4.2 million ㎡ and 33.54 million ㎥ of storage, due for completion in October 2027 with filling from 2028 to 2033.",
+          "src": "오늘계약",
+          "url": "https://www.todaydata.co.kr/contract/7fcc052fe9a888e54210"
+        },
+        {
+          "date": "2026-12-19",
+          "cat": "wind",
+          "ko": "2027년 1월 RPS→경쟁입찰 '계약시장' 전환…지연·허수 계통 접속용량 23GW(해상풍력 약 15GW) 회수",
+          "en": "Korea moves to a bidding-based contract market in January 2027, reclaiming 23 GW of idle grid connection rights (about 15 GW offshore wind)",
+          "sko": "낙찰 사업자가 한전과 원칙적으로 20년간 고정가격 전력구매계약(CfD)을 체결하는 계약시장제도로 전환하며, REC 현물시장은 2029년 말까지 한시 운영됩니다. 지연·허수 사업 326건 약 23GW의 접속용량을 회수하고 원칙적으로 경쟁입찰 낙찰자에게 접속권을 부여합니다.",
+          "sen": "Winners will sign 20-year fixed-price contracts (CfD) with KEPCO, with the REC spot market running only to end-2029. Some 326 delayed or idle projects holding about 23 GW (roughly 15 GW offshore wind) lose their grid rights, which go to auction winners as a rule.",
+          "src": "메가경제",
+          "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065578401838927"
+        },
+        {
+          "date": "2026-12-19",
+          "cat": "cable",
+          "ko": "한전, 2027년 1분기 525kV 새만금~서화성 HVDC 해저케이블 약 1조 2,000억 원 발주 추진",
+          "en": "KEPCO to tender the 525 kV Saemangeum–Seohwaseong HVDC subsea cable (about KRW 1.2 trillion) in Q1 2027",
+          "sko": "약 220km·2GW 규모로 2030년 12월 준공을 목표로 합니다. 설치조건부 물품구매 협상계약으로 발주하며, 2028년 6월까지 Type·PQ 성적서와 포설선박을 확보하지 못하면 계약을 해지하는 특수조건이 붙습니다.",
+          "sen": "The roughly 220 km, 2 GW link targets completion in December 2030 and will be tendered as a supply-and-install negotiated contract; failing to secure Type and PQ certificates and a lay vessel by June 2028 can trigger termination.",
+          "src": "시사저널e",
+          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425502"
+        },
+        {
+          "date": "2026-12-18",
+          "cat": "wind",
+          "ko": "진도 해상풍력 집적화단지 3.6GW, 군 작전성 이행합의서 '막바지 협의'",
+          "en": "Jindo 3.6 GW offshore wind cluster nears military-operations compliance agreement",
+          "sko": "이재각 진도군수가 12월 18일 해군작전사령부를 찾아 3.6GW 집적화단지(1단계 1.47GW·2단계 2.13GW)의 지정 조건인 이행합의서를 논의했습니다. 육상 연결에 해남~신강진 약 87km 송전선로와 공동접속설비(2029년 착공·2031년 말 준공)가 남아 있습니다.",
+          "sen": "Jindo Governor Lee Jae-kak visited Navy Operations Command on 18 December to discuss the agreement condition attached to the 3.6 GW cluster (1.47 GW phase 1, 2.13 GW phase 2). An 87 km transmission line via Haenam and shared grid facilities (2029 start, end-2031) remain.",
+          "src": "공간뉴스",
+          "url": "http://m.ispacenews.co.kr/article.php?aid=16650066369"
+        },
+        {
+          "date": "2026-12-18",
+          "cat": "cable",
+          "ko": "LS전선·대한전선 수주잔고 14조 원 돌파…구미 100%·당진 90% '풀가동'",
+          "en": "LS Cable and Taihan Electric backlogs pass KRW 14 trillion, with Gumi above 100% and Dangjin above 90% utilisation",
+          "sko": "3분기 말 수주잔고는 LS전선 9조 9,919억 원(+51.4%), 대한전선 4조 3,073억 원(+26%)입니다. LS전선은 미국 LS그린링크를 2027년 하반기 완공해 2028년 1분기 양산하고, 대한전선은 당진 해저케이블 2공장을 2027년 가동 목표로 짓고 있습니다.",
+          "sen": "At end-September LS Cable held KRW 9.99 trillion (+51.4%) and Taihan KRW 4.31 trillion (+26%). LS Cable's US plant LS GreenLink is due in H2 2027 with output from Q1 2028, while Taihan's second Dangjin submarine cable plant is targeted for 2027.",
+          "src": "미디어펜",
+          "url": "https://www.mediapen.com/news/view/1145810"
+        },
+        {
+          "date": "2026-12-15",
+          "cat": "wind",
+          "ko": "한국서부발전–시네라 리뉴어블(SRE), 여수 문도 해상풍력 840MW 공동개발 MOU",
+          "en": "KOWEPO and SRE sign an MOU to co-develop the 840 MW Yeosu Mondo offshore wind project",
+          "sko": "12월 15일 체결한 협약으로, 여수시 거문도 주변 해역의 고정식(재킷 기초) 840MW 사업입니다. 수심 35~60m이며 이미 발전사업허가를 확보한 상태로, SRE는 한국·대만·일본에서 6GW 이상을 개발 중입니다.",
+          "sen": "Signed on 15 December, the 840 MW fixed-bottom (jacket) project sits around Geomundo at 35-60 m water depth and already holds a generation licence; SRE is developing more than 6 GW across Korea, Taiwan and Japan.",
+          "src": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215108200063"
+        },
+        {
+          "date": "2026-12-18",
+          "cat": "wind",
+          "ko": "대만 Greater Changhua 2b·4(920MW) 상업운전…석션버킷 자켓 66기·SG 14MW",
+          "en": "Taiwan's Greater Changhua 2b·4 (920 MW) enters commercial operation with 66 suction-bucket jacket foundations",
+          "sko": "Ørsted가 12월 18일 대만 장화현 이안 35~60km 해역에서 상업운전을 선언했습니다. SG 14MW 터빈 66기가 석션버킷 자켓 위에 설치돼 1.82GW Greater Changhua 클러스터가 완성됐으며, 전력은 기업 PPA로 공급됩니다.",
+          "sen": "Ørsted declared commercial operation on 18 December for the site 35-60 km off Changhua, where 66 SG 14 MW turbines on suction-bucket jackets complete the 1.82 GW cluster; power goes to corporate PPAs.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/offshore-wind/orsted-unleashes-920mw-taiwan-offshore-wind-farm/"
+        },
+        {
+          "date": "2026-12-18",
+          "cat": "wind",
+          "ko": "네덜란드 OranjeWind(795MW), 모노파일 53기·2차 강재 설치 완료…예정보다 빨라",
+          "en": "Netherlands' OranjeWind (795 MW) completes all 53 monopiles and secondary steel ahead of schedule",
+          "sko": "RWE·TotalEnergies가 12월 18일 발표했습니다. Jan De Nul의 Les Alizés가 모노파일을, DEME의 Innovation이 액세스 플랫폼·보트랜딩 등 2차 강재를 설치했으며, 현재 세굴보호와 어레이 케이블 포설이 진행 중입니다. 2027년 봄 터빈 설치, 2028년 완전 상업운전 목표입니다.",
+          "sen": "RWE and TotalEnergies said on 18 December that Jan De Nul's Les Alizés set the monopiles and DEME's Innovation installed secondary steel; scour protection and array cable laying are under way, with turbines from spring 2027 and full operation in 2028.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/offshore-wind/rwe-totalenergies-wrap-up-oranjewind-foundations/"
+        },
+        {
+          "date": "2026-12-18",
+          "cat": "cable",
+          "ko": "독일 Amprion, 2GW BalWin2 해상 계통연계 일정 연기…N-10.1 2032년 9월·N-10.3 2033년 3월",
+          "en": "Germany's Amprion delays the 2 GW BalWin2 grid connection to September 2032 and March 2033",
+          "sko": "해저 케이블 약 165km와 육상 지중케이블 215km로 베스터카펠른 계통에 접속하며, Norderney 섬 하부를 통과해 힐겐리더지엘 부근에서 육양합니다. 부지 분할과 입찰 불발로 당초 2031년에서 1~2년 미뤄졌고 새 입찰은 2027년 예정입니다.",
+          "sen": "The link uses about 165 km of subsea cable and 215 km of onshore cable to Westerkappeln, passing under Norderney and landing near Hilgenriedersiel. Site splitting and a failed auction pushed it from 2031 by one to two years, with a new auction due in 2027.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/offshore-wind/amprion-pushes-back-2gw-balwin2-connection/"
+        },
+        {
+          "date": "2026-12-18",
+          "cat": "wind",
+          "ko": "Skyborn Renewables, Ørsted의 폴란드 Baltica 3(약 1GW·1,045MW) 지분 50% 인수",
+          "en": "Skyborn Renewables to buy Ørsted's 50% stake in Poland's 1 GW Baltica 3",
+          "sko": "PGE Baltica와 계약을 체결했으며 거래 종결은 2027년 1분기 예정입니다. 이안 약 25km, 약 70기×15MW 터빈 규모로 2027년 상반기 주요 기자재·용역 조달이 시작되고, 2032년 상업운전 목표입니다.",
+          "sen": "Skyborn signed with PGE Baltica for Ørsted's half of the project about 25 km offshore (roughly 70 x 15 MW), closing in Q1 2027; Tier 1 procurement starts in H1 2027 and commercial operation is targeted for 2032.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/offshore-wind/skyborn-swoops-for-orsted-stake-in-baltica-3/"
+        },
+        {
+          "date": "2026-12-18",
+          "cat": "wind",
+          "ko": "Fraunhofer IWES, 독일 북해 N-9.5 12개월 풍황 측정 완료…Lidar 부표 2기, 활용 데이터 96%",
+          "en": "Fraunhofer IWES completes a 12-month wind measurement at Germany's North Sea N-9.5 with two Lidar buoys, 96% usable data",
+          "sko": "해수면 기준 42~250m 전 구간 기술 가용률 100%, 품질검증 후 활용 가능 데이터 96% 이상으로 파고 7m 조건에서도 국제 기준을 웃돌았습니다. 품질검증된 해양기상 데이터는 BSH Data Hub의 사전조사 자료로 입찰자에게 제공됩니다.",
+          "sen": "Technical availability was 100% between 42 and 250 m above sea level and over 96% of data passed quality checks even with waves above 7 m; the verified metocean dataset goes to bidders through the BSH Data Hub.",
+          "src": "OffshoreWIND.biz",
+          "url": "https://www.offshorewind.biz/2026/12/18/wind-measurement-campaign-completed-at-german-offshore-wind-site-planned-for-2028-tender"
+        },
+        {
+          "date": "2026-12-15",
+          "cat": "wind",
+          "ko": "대만 3-3 입찰, Ørsted 'Dadu 1' 840MW 낙찰…3.6GW 계획 중 확정 물량 840MW(23.3%)",
+          "en": "Ørsted wins 840 MW Dadu 1 in Taiwan's Round 3.3 — only 840 MW of a planned 3.6 GW awarded",
+          "sko": "대만 경제부가 창화현 이안 38~61km 해역의 Dadu 1(최대 잠재 924MW, 2031년 운영 목표)을 배정했습니다. CIP Fengmiao 3와 해역이 약 90% 겹치는 경쟁이었으며, 당초 3.6GW 계획 중 확정 물량은 23.3%에 그쳤습니다.",
+          "sen": "Taiwan's Ministry of Economic Affairs awarded Dadu 1, 38-61 km off Changhua (up to 924 MW potential, operation targeted for 2031), after a contest overlapping about 90% with CIP's Fengmiao 3; just 23.3% of the 3.6 GW plan is now allocated.",
+          "src": "Asia Wind Energy Association",
+          "url": "https://w3.windfair.net/wind-energy/pr/50119-offshore-wind-asia-taiwan-china-orsted"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "items": [
