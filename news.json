@@ -1,6 +1,151 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "issues": [
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "date": "2026-12-23",
+          "cat": "wind",
+          "ko": "두산에너빌리티, 제주 한동평대해상풍력 구매·시공(PC) 6,195억 원 수주…10MW 국산 터빈 11기·110MW, 2031년 4월 준공",
+          "en": "Doosan Enerbility wins KRW 619.5 bn PC contract for Jeju Handong–Pyeongdae offshore wind (110 MW, 11 x 10 MW)",
+          "sko": "두산에너빌리티가 12월 22일 한동평대해상풍력㈜와 6,195억 원(부가세 제외) 구매·시공(PC) 계약을 체결하고 23일 공시했습니다. 제주 구좌읍 평대·한동리 공유수면에 10MW급 국산 터빈 11기(110MW)를 설치하며, 계약기간은 2031년 4월 30일까지입니다. 한국동서발전 컨소시엄이 주도하는 '공공주도 1호' 해상풍력입니다.",
+          "sen": "Doosan Enerbility signed a KRW 619.5 bn purchase-and-construction (PC) contract on Dec 22 for the Handong–Pyeongdae offshore wind farm off Jeju: 11 x 10 MW domestic turbines (110 MW) in waters off Gujwa-eup, running to April 30, 2031, led by a KOWEPO consortium as Korea's first public-led offshore wind project.",
+          "src": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261223_0003921701"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "cable",
+          "ko": "LS전선, 동해 해저케이블 공장 '서해안 HVDC' 핵심 기지로…525kV·80℃ HVDC 사전적격 통과, 해저 6동 1,600억 추가 투자",
+          "en": "LS Cable's Donghae subsea cable plant becomes hub for West Sea HVDC; 525 kV/80℃ HVDC passes pre-qualification",
+          "sko": "LS전선이 강원 동해시 공장을 서해안 HVDC의 핵심 생산기지로 키우고 있습니다. 새만금~서화성 525kV급 해저 송전망을 겨냥해 1,600억 원을 추가 투자해 해저 6동을 건설 중이며, 2026년 7월 국내 최초로 525kV·80℃급 HVDC 해저케이블 사전적격성 평가를 통과해 송전용량을 최대 25% 늘렸습니다.",
+          "sen": "LS Cable is building a sixth Donghae submarine-cable building with KRW 160 bn more investment to supply the Saemangeum–Seohwaseong 525 kV HVDC link; in July 2026 it became the first Korean firm to pass 525 kV/80℃ HVDC pre-qualification, lifting capacity by up to 25%.",
+          "src": "매일경제",
+          "url": "https://www.mk.co.kr/news/special-edition/12241316"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "cable",
+          "ko": "대한전선, 당진 해저케이블 2공장 1단계 4,972억 원…연 생산능력 최대 1조 4,500억 원, 포설선 2척 체제",
+          "en": "Taihan building KRW 497.2 bn Dangjin cable plant phase 1; output to reach up to KRW 1.45 tn with two lay vessels",
+          "sko": "대한전선이 4,972억 원 규모의 당진 해저케이블 2공장 1단계를 2027년 준공 목표로 추진 중입니다. 640kV HVDC·400kV HVAC 라인으로, 1·2공장 합산 연간 생산능력은 최대 1조 4,500억 원으로 추산됩니다. 1만 1,000t급 포설선 '대한커넥터'를 확보해 '팔로스'와 2척 체제를 갖췄습니다.",
+          "sen": "Taihan is building phase 1 of its second Dangjin submarine-cable plant (KRW 497.2 bn, due 2027) for 640 kV HVDC and 400 kV HVAC; combined annual output is put at up to KRW 1.45 tn, backed by the 11,000 t lay vessel Daehan Connector alongside Palos.",
+          "src": "마켓타임즈",
+          "url": "https://markettimes.co.kr/2026/12/23/%eb%8c%80%ed%95%9c%ec%a0%84%ec%84%a0-%ed%95%b4%ec%a0%80%ec%bc%80%ec%9d%b4%eb%b8%94-%ec%83%9d%ec%82%b0%ec%8b%9c%ea%b3%b5-%ec%97%ad%eb%9f%89-%ed%99%95%eb%8c%80%ea%b5%ad%eb%82%b4%ec%99%b8-%ec%88%98/"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "pipeline",
+          "ko": "동해가스전 CCS 재도전…연 5만톤급 해양 주입 실증, 2027~2031년 국비 약 400억 원",
+          "en": "Donghae gas field CCS revived as 50,000 t/yr offshore injection pilot with about KRW 40 bn in state funding",
+          "sko": "기후에너지환경부가 2027~2031년 국비 약 400억 원(2027년 56억 원)을 투입해 연 5만톤급 CO₂ 해양 주입 실증과 주입 유량·압력 실시간 제어, 염수 침전을 고려한 최적 주입 설계를 추진합니다. 해광법 개정으로 구조물 전환 시 원상회복 의무 면제가 가능해졌지만 기준은 2027년 3월 시행령에 담깁니다.",
+          "sen": "The climate ministry plans about KRW 40 bn over 2027-2031 (KRW 5.6 bn in 2027) for a 50,000 t/yr CO2 offshore injection pilot covering real-time flow and pressure control and salt-precipitation-aware injection design; the amended seabed-mineral law allows waiving decommissioning when structures are repurposed, with rules due in March 2027.",
+          "src": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009825"
+        },
+        {
+          "date": "2026-12-22",
+          "cat": "wind",
+          "ko": "해상풍력 설치선 관세 경감 신설…2028년 말까지 수입신고분, 중소·중견 50%·그 외 30% (조특법 §118의3)",
+          "en": "Korea introduces tariff relief for offshore wind installation vessels: 50% for SMEs, 30% for others",
+          "sko": "조세특례제한법 제118조의3(법률 제22152호, 12월 22일 공포, 2027년 1월 1일 시행)이 신설돼 2028년 12월 31일까지 풍력터빈설치선 등 대통령령이 정하는 선박을 수입하는 경우 관세를 중소·중견기업 50%, 그 외 30% 경감합니다. 기준은 입항일이 아니라 수입신고일이며, 대상 선박 범위는 시행령에 위임됐습니다.",
+          "sen": "New Article 118-3 of the Restriction of Special Taxation Act (promulgated Dec 22, effective Jan 1, 2027) cuts tariffs by 50% for SMEs and 30% for others on wind-turbine installation vessels and similar ships imported by Dec 31, 2028, keyed to the import declaration date; the vessel scope is left to the enforcement decree.",
+          "src": "국가법령정보센터",
+          "url": "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=292831"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "dredging",
+          "ko": "제6차 국가물류기본계획(2026~2035) 확정…남부 해양수도권·부산·인천 완전 자동화 터미널·국가필수선대 92척",
+          "en": "Korea sets 6th National Logistics Master Plan (2026-2035): southern maritime cluster, fully automated Busan/Incheon terminals, 92-ship state fleet",
+          "sko": "국토교통부와 해양수산부가 12월 23일 제6차 국가물류기본계획(2026~2035년)을 확정·발표했습니다. 부산항 신항·진해신항·울산·경남을 잇는 남부 해양수도권 육성, 부산항·인천항 완전 자동화 터미널 적기 조성, 국가필수선대 92척 이상 확충, 북극항로 특화 물류거점 구축이 핵심입니다.",
+          "sen": "The land and oceans ministries finalized the 6th National Logistics Master Plan for 2026-2035 on Dec 23: a southern maritime cluster linking Busan New Port, Jinhae New Port, Ulsan and Gyeongnam, fully automated Busan and Incheon terminals, a state fleet of at least 92 ships and an Arctic route logistics hub.",
+          "src": "정책브리핑",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795108"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "wind",
+          "ko": "COP 아태 총괄 \"태안해상풍력 내년 착공…10m 모노파일·해상변전소 국내 조달, 전용 항만이 관건\"",
+          "en": "COP Asia-Pacific head: Taean offshore wind to start construction next year; 10 m monopiles and offshore substation sourced domestically",
+          "sko": "코펜하겐 오프쇼어 파트너스(COP) 예스퍼 홀스트 아시아태평양 총괄이 22일 서울 인터뷰에서 태안해상풍력(한국서부발전·뷔나에너지 공동개발)을 내년 착공 목표로 추진 중이라며 해상변전소는 HD현대중공업, 모노파일은 GS엔텍과 공급을 확정했다고 밝혔습니다. 한국의 건설·배후·O&M 항만 부족을 지적하고 단계적 투자를 제안했습니다.",
+          "sen": "COP's Asia-Pacific head Jesper Holst said in a Dec 22 Seoul interview that the Taean offshore wind farm targets construction next year, with HD Hyundai Heavy Industries selected for the offshore substation and GS Entec for monopiles about 10 m in diameter; he urged phased investment in Korean construction, support and O&M ports.",
+          "src": "네이트뉴스(아시아경제)",
+          "url": "https://news.nate.com/view/20261223n05765"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "wind",
+          "ko": "Norfolk Vanguard West 첫 모노파일 완성…Haizea, 해상운송까지 확장, V236-15MW 92기",
+          "en": "First monopile completed for Norfolk Vanguard West; Haizea extends into offshore transport for 92 x V236-15 MW",
+          "sko": "스페인 Haizea Wind Group이 RWE의 Norfolk Vanguard West용 첫 모노파일 제작을 완료했습니다(12월 22일 발표). RWE는 Vestas V236-15.0MW 92기를 확정 발주했으며, 해상 공사는 2027년 초 착공, 첫 기초 설치는 2027년 상반기 예정입니다. Haizea는 마셜링 항만까지 해상운송으로 사업 범위를 넓혔습니다.",
+          "sen": "Spain's Haizea Wind Group completed the first monopile for RWE's Norfolk Vanguard West on Dec 22; RWE ordered 92 Vestas V236-15.0 MW turbines, with offshore work from early 2027 and first installations in the first half of 2027. Haizea has extended from fabrication into transport to the marshalling port.",
+          "src": "OffshoreWIND.biz",
+          "url": "https://www.offshorewind.biz/2026/12/23/first-monopiles-for-norfolk-vanguard-west-offshore-wind-farm-completed"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "wind",
+          "ko": "Napkin Innovation, '버튼식' 무그라우트 재킷 연결재에 Innovate UK 지원…2027년 실증",
+          "en": "Napkin Innovation wins Innovate UK funding for push-button grout-free jacket connector, demo in 2027",
+          "sko": "글래스고 스타트업 Napkin Innovation이 영국 정부 Future Offshore Wind Technologies Competition(1,000만 파운드) 지원을 확보해 재킷 하부구조물과 파일을 연결하는 그라우트 접합을 대체하는 기계식 연결재를 개발합니다. SSE Renewables·Seaway 7 등이 파트너이며 2027년 실규모 실증을 목표로 합니다.",
+          "sen": "Glasgow startup Napkin Innovation secured UK funding from the GBP 10 mn Future Offshore Wind Technologies Competition to develop a mechanical connector replacing grouted jacket-to-pile connections, with SSE Renewables, Seaway 7 and others as partners and a full-scale demonstration targeted for 2027.",
+          "src": "OffshoreWIND.biz",
+          "url": "https://www.offshorewind.biz/2026/12/23/glasgow-startup-secures-innovate-uk-funding-for-push-button-offshore-wind-foundation-connector"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "wind",
+          "ko": "Ocergy 준잠수식 부유체 OCG-Wind, DNV 기본설계 인증…18.5MW·수심 220m·50년 Hs 13.3m",
+          "en": "DNV grants basic design certification to Ocergy's OCG-Wind semisubmersible: 18.5 MW, 220 m depth, 50-year Hs 13.3 m",
+          "sko": "DNV가 미국 Ocergy의 4주식 준잠수식 부유식 플랫폼 OCG-Wind에 기본설계 인증을 부여했습니다. 18.5MW 터빈, 수심 220m, 50년 재현 유의파고 13.3m 조건이 적용됐으며 압축공기 트림 시스템·텐던·볼트 체결부도 검토 범위에 포함됐습니다.",
+          "sen": "DNV certified the basic design of Ocergy's four-column semisubmersible OCG-Wind under conditions of an 18.5 MW turbine, 220 m water depth and a 50-year significant wave height of 13.3 m, covering the compressed-air trim system, tendons and bolted joints.",
+          "src": "OffshoreWIND.biz",
+          "url": "https://www.offshorewind.biz/2026/12/23/ocergy-secures-basic-design-certification-for-semi-submersible-floating-offshore-wind-platform"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "wind",
+          "ko": "RWE, 독일 송전망사 Amprion 지분 약 59%로 확대…연방카르텔청 승인",
+          "en": "RWE raises Amprion stake to about 59% with Federal Cartel Office approval",
+          "sko": "RWE가 독일 연방카르텔청 승인을 받아 송전망 운영사 Amprion 지분을 약 59%로 늘렸습니다. M31 지분 3%를 사들인 데 이어 에너지 KG 지분 1.4%를 추가 취득했습니다. 발전사가 북해 HVDC 송전망 TSO의 지배권을 갖게 돼 계통연계 투자·일정에 대한 발언권이 커집니다.",
+          "sen": "With Federal Cartel Office approval, RWE lifted its stake in German transmission system operator Amprion to about 59%, buying 3% from M31 and another 1.4% stake; the generator gains more say over North Sea HVDC grid investment and schedules.",
+          "src": "OffshoreWIND.biz",
+          "url": "https://www.offshorewind.biz/2026/12/23/rwe-increases-ownership-stake-in-amprion"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "wind",
+          "ko": "한국, 육상풍력 300MW 경쟁입찰 개시…공공 70MW·민간 230MW, 상한 €113.53/MWh",
+          "en": "Korea opens 300 MW onshore wind auction: 70 MW public, 230 MW private, cap €113.53/MWh",
+          "sko": "한국이 육상풍력 300MW 경쟁입찰을 개시했습니다. 공공 주도 70MW, 민간 주도 230MW로 나눠 모집하며, 입찰 상한가격은 본토 €113.53/MWh, 제주 €113.51/MWh입니다. 평가는 비가격 지표 50점과 입찰가격 50점, 계약기간 20년이며 입찰 마감은 2027년 2월 2일입니다.",
+          "sen": "Korea opened a 300 MW onshore wind auction split into 70 MW public-led and 230 MW private-led volumes, with price caps of €113.53/MWh on the mainland and €113.51/MWh on Jeju, a 50-50 non-price/price evaluation, 20-year contracts and a Feb 2, 2027 deadline.",
+          "src": "reNEWS",
+          "url": "https://www.renews.biz/onshore-wind/south-korea-launches-300mw-onshore-auction/"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "pipeline",
+          "ko": "McDermott, 브라질 Campos Basin 해저 시공 캠페인 완료…강성 가스관 회수·교체 포함",
+          "en": "McDermott completes multi-scope subsea campaign in Brazil's Campos Basin, including rigid gas line recovery and replacement",
+          "sko": "미국 McDermott가 브라질 Campos Basin에서 강성 배관 2건 설치, 해저 인프라 캠페인, 강성 가스관 회수·교체를 포함한 복수 범위 해저 시공 캠페인을 완료했습니다. Amazon과 North Ocean 102 두 척으로 수행했으며 Amazon은 브라질 해역 첫 투입이었습니다.",
+          "sen": "McDermott completed a multi-scope subsea campaign in Brazil's Campos Basin covering two rigid pipeline installations, a subsea infrastructure campaign and rigid gas line recovery and replacement, using the vessels Amazon (its first Brazil deployment) and North Ocean 102.",
+          "src": "Offshore Energy",
+          "url": "https://www.offshore-energy.biz/2026/12/23/two-mcdermott-vessels-complete-multi-scope-subsea-campaign-in-brazils-campos-basin"
+        },
+        {
+          "date": "2026-12-23",
+          "cat": "dredging",
+          "ko": "KMEW, 인도 Paradip Port 3년 유지준설 낙찰…₹443.36 crore(약 4,770만 달러), 3년 1,242만㎥",
+          "en": "KMEW wins three-year maintenance dredging at India's Paradip Port: INR 443.36 crore (about $47.7 mn), 12.42 million ㎥",
+          "sko": "인도 Knowledge Marine & Engineering Works가 Paradip Port Authority로부터 3년 유지준설 낙찰통지서를 받았습니다. 계약 규모는 ₹443.36 crore(약 4,770만 달러), 물량은 연간 약 414만㎥·3년 약 1,242만㎥입니다. TSHD 'River Pearl 48'을 투입해 연 180일은 Paradip, 150일은 New Mangalore에서 운용합니다.",
+          "sen": "India's Knowledge Marine & Engineering Works received a three-year maintenance dredging award from Paradip Port Authority worth INR 443.36 crore (about $47.7 mn) for roughly 4.14 million ㎥ a year, 12.42 million ㎥ in total, deploying its TSHD River Pearl 48 for about 180 days a year at Paradip and 150 at New Mangalore.",
+          "src": "DredgingToday",
+          "url": "https://www.dredgingtoday.com/2026/12/23/kmew-wins-paradip-port-dredging-contract"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "items": [
